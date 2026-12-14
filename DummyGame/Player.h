@@ -15,7 +15,8 @@ struct Player {
 	int Ammunition = 10;
 	int Level = 0;
 	int XP = 0;
-	int LastButtonPressed; // 0 = W, 1 = S, 2 = A, 3 = D
+	// used for attacks
+	int LastButtonPressed; // 0 = W, 1 = S, 2 = A, 3 = D 
 	bool AttackStatus;
 	Vec2 Position;
 };

@@ -26,5 +26,5 @@ void render() {
 
         std::cout << "HP: " << p.Health << "\n" << "AMMO: " << p.Ammunition;
         p.AttackStatus = false;
-        SetConsoleCursorPosition(GetStdHandle(STD_OUTPUT_HANDLE), { 0, 0 });
+        system("cls");
 }
