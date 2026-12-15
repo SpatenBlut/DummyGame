@@ -19,18 +19,20 @@ int main()
 
     //game loop
     using clock = std::chrono::steady_clock;
-    constexpr auto TICK = std::chrono::milliseconds(50); // 20 Ticks/s
+    constexpr auto TICK = std::chrono::milliseconds(10);
 
     auto nextTick = clock::now();
 
 	while (true) {
-        //revert the bool
-        doubleTick = !doubleTick;
 
 		update();
 		render();
         
         nextTick += TICK;
+        // for player speed count
+        SpeedCountY++;
+        SpeedCountX++;
+
         std::this_thread::sleep_until(nextTick);
 
 	}
