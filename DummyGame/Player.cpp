@@ -9,7 +9,6 @@ bool CheckPos(int FuturPlayerPosX, int FuturPlayerPosY) {
     }
 }
 
-
 int LastSize = 0;
 
 void Velocity(Player& p) {
@@ -34,25 +33,21 @@ void PlayerEatFruit(Player& p, Fruit& f) {
 void PlayerInteraction(Player& p) {
     if (GetAsyncKeyState('W') & 0x8000) {
         if (CheckPos(p.Position.x, p.Position.y - 1)) {
-            //p.Position.y -= 1;
             p.LastButtonPressed = 0;
         }
     }
     if (GetAsyncKeyState('S') & 0x8000) {
         if (CheckPos(p.Position.x, p.Position.y + 1)) {
-            //p.Position.y += 1;
             p.LastButtonPressed = 1;
         }
     }
     if (GetAsyncKeyState('A') & 0x8000) {
         if (CheckPos(p.Position.x - 1, p.Position.y)) {
-            //p.Position.x -= 1;
             p.LastButtonPressed = 2;
         }
     }
     if (GetAsyncKeyState('D') & 0x8000) {
         if (CheckPos(p.Position.x + 1, p.Position.y)) {
-            //p.Position.x += 1;
             p.LastButtonPressed = 3;
         }
     }
@@ -76,6 +71,7 @@ void PlayerMovement(Player& p) {
         }
         SpeedCountY = 0;
     }
+
     if (SpeedCountX >= p.Speed / 2) {
         if (movementCheck) {
             switch (p.LastButtonPressed) {
