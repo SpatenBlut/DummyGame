@@ -27,5 +27,4 @@ void Attack();
 bool CheckPos(int FuturPlayerPosX, int FuturPlayerPosY);
 void PlayerInteraction(Player& p);
 void PlayerMovement(Player& p);
-void Velocity(Player& p);
 void PlayerEatFruit(Player& p, Fruit& f);

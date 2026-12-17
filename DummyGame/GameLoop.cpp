@@ -4,7 +4,6 @@ Player p;
 Fruit f;
 
 void update() {
-    Velocity(p);
     PlayerInteraction(p);
     PlayerMovement(p);
     PlayerEatFruit(p, f);

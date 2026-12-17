@@ -11,13 +11,6 @@ bool CheckPos(int FuturPlayerPosX, int FuturPlayerPosY) {
 
 int LastSize = 0;
 
-void Velocity(Player& p) {
-    if (p.Size > LastSize) {
-        LastSize = p.Size;
-        p.Speed = p.Speed - p.Size / 4;
-    }
-}
-
 void RandomFruitPosition(Fruit& f) {
     f.Position.x = rand() % (WIDTH - 2) + 1;
     f.Position.y = rand() % (HEIGHT - 2) + 1;
